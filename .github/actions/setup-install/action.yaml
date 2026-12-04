@@ -18,9 +18,9 @@ runs:
           ${{ runner.os }}-Yarn-main-
 
     - name: Setup Node
-      uses: ./.github/actions/setup-node
+      uses: $/.github/actions/setup-node
       with:
         node-version: ${{ inputs.node-version }}
 
     - name: Install dependencies
-      uses: ./.github/actions/deps-install
+      uses: $/.github/actions/deps-install
